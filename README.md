@@ -10,7 +10,7 @@ Personal portfolio website for [Yeshil Bangera](https://yeshilbangera.github.io)
 - Scroll-driven cinematic storytelling with reduced-motion support
 - Résumé-based career outcomes and technical capabilities
 - Public GitHub project highlights
-- Direct Google Scholar and publication links
+- Complete Google Scholar publication list with official paper links
 - Search and social metadata
 - Custom 404 page, robots file, and sitemap
 - Lightweight static deployment with no runtime dependencies
