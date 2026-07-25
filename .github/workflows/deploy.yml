@@ -6,6 +6,10 @@ on:
       - main
     paths:
       - "index.html"
+      - "experience.html"
+      - "publications.html"
+      - "blog.html"
+      - "blog-modern-analytics.html"
       - "404.html"
       - ".nojekyll"
       - "robots.txt"
@@ -19,6 +23,10 @@ on:
       - main
     paths:
       - "index.html"
+      - "experience.html"
+      - "publications.html"
+      - "blog.html"
+      - "blog-modern-analytics.html"
       - "404.html"
       - ".nojekyll"
       - "robots.txt"
@@ -42,7 +50,7 @@ jobs:
       - name: Build static site 🔧
         run: |
           mkdir -p _site/assets/css _site/assets/js
-          cp index.html 404.html .nojekyll robots.txt sitemap.xml _site/
+          cp index.html experience.html publications.html blog.html blog-modern-analytics.html 404.html .nojekyll robots.txt sitemap.xml _site/
           cp assets/css/portfolio.css _site/assets/css/
           cp assets/js/portfolio.js _site/assets/js/
           cp assets/favicon.svg _site/assets/
