@@ -4,10 +4,13 @@ Personal portfolio website for [Yeshil Bangera](https://yeshilbangera.github.io)
 
 ## What is included
 
-- Responsive dark-tech visual design
+- Responsive dark-tech visual design with a highlighted name and role
 - Accessible keyboard and mobile navigation
-- Professional expertise and selected work
+- Multi-page experience, publications, and blog sections
+- Scroll-driven cinematic storytelling with reduced-motion support
+- Résumé-based career outcomes and technical capabilities
 - Public GitHub project highlights
+- Direct Google Scholar and publication links
 - Search and social metadata
 - Custom 404 page, robots file, and sitemap
 - Lightweight static deployment with no runtime dependencies
@@ -27,6 +30,10 @@ Changes merged into `main` are packaged by `.github/workflows/deploy.yml` and pu
 ## Core files
 
 - `index.html` — site content and structure
+- `experience.html` — résumé-based career timeline and skills
+- `publications.html` — research and Google Scholar links
+- `blog.html` — article index
+- `blog-modern-analytics.html` — first long-form article
 - `assets/css/portfolio.css` — design system and responsive layout
-- `assets/js/portfolio.js` — navigation and reveal interactions
+- `assets/js/portfolio.js` — navigation, reveal, and scroll-story interactions
 - `.github/workflows/deploy.yml` — GitHub Pages deployment
