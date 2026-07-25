@@ -54,14 +54,17 @@ if ("IntersectionObserver" in window) {
 }
 
 if (story && storySteps.length > 0 && !reduceMotion.matches) {
-  const labels = ["DISCOVER", "ENGINEER", "ACTIVATE"];
+  const labels = ["DISCOVER", "ENGINEER", "ACTIVATE", "COMPOUND"];
   let frameRequested = false;
 
   const updateStory = () => {
     const rect = story.getBoundingClientRect();
     const scrollable = Math.max(story.offsetHeight - window.innerHeight, 1);
     const progress = Math.min(Math.max(-rect.top / scrollable, 0), 1);
-    const stage = Math.min(Math.floor(progress * storySteps.length), 2);
+    const stage = Math.min(
+      Math.floor(progress * storySteps.length),
+      storySteps.length - 1,
+    );
 
     story.style.setProperty("--story-progress", progress.toFixed(3));
     story.style.setProperty("--story-stage", String(stage));
